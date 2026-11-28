@@ -1,0 +1,21 @@
+export type Listing = {
+  id: string;
+  public_id: string;
+  slug: string;
+  title: string;
+  make: string;
+  model: string;
+  year: number;
+  price_aed: number;
+  mileage_km: number;
+  location: string;
+  regional_spec: string;
+  transmission: string;
+  fuel_type: string;
+  body_type: string;
+  description: string;
+  image_url: string;
+  seller_type: 'dealer' | 'private';
+  status: 'published' | 'sold';
+  published_at: string;
+};

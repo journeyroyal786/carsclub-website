@@ -1,0 +1,5 @@
+import Link from 'next/link';
+
+export function Footer() {
+  return <footer className="site-footer"><div className="container footer-grid"><div><Link href="/" className="brand brand-light"><span className="brand-mark">A</span><span>UAE<span className="brand-accent">AUTO</span></span></Link><p>Discover your next car across the UAE.</p></div><div><h3>Marketplace</h3><Link href="/cars-for-sale/">Cars for sale</Link><Link href="/used-cars-for-sale/">Used cars</Link><Link href="/sell-your-car/">Sell your car</Link></div><div><h3>Explore</h3><Link href="/car-dealers/">Dealers</Link><Link href="/car-tools/">Car tools</Link><Link href="/car-guides/">Guides</Link></div><div><h3>Information</h3><Link href="/about-us/">About</Link><Link href="/contact-us/">Contact</Link><span className="footer-note">Legal and privacy pages are required before launch.</span></div></div><div className="container footer-bottom">© {new Date().getFullYear()} UAE Auto Marketplace. Demo listings are illustrative.</div></footer>;
+}

@@ -1,0 +1,4 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+export const metadata:Metadata={title:'Car Dealers in UAE',description:'Explore automotive dealers and showrooms across the UAE.'};
+export default function DealersPage(){return <div className="content-wrap container"><h1 className="page-title">Car dealers in UAE</h1><p className="lead">Dealer directory and showroom inventory features are planned for the next implementation stage.</p><div className="info-grid"><div className="info-card"><h3>Dealer directory</h3><p>Browse dealers by emirate and specialization.</p></div><div className="info-card"><h3>Dealer inventory</h3><p>View available vehicles from registered dealers.</p></div><div className="info-card"><h3>Dealer onboarding</h3><p>Dealer registration and verification will be added.</p></div></div><p style={{marginTop:24}}><Link className="btn btn-primary" href="/contact-us/">Contact us about dealer access</Link></p></div>}

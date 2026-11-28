@@ -1,0 +1,3 @@
+import type { Metadata } from 'next';
+export const metadata:Metadata={title:'About Us',description:'About the UAE automotive marketplace.'};
+export default function AboutPage(){return <div className="content-wrap container"><h1 className="page-title">About UAE Auto Marketplace</h1><p className="lead">A marketplace concept to help people discover vehicles, compare listing details and connect with sellers throughout the UAE.</p><p>This starter website is a development scaffold. Company identity, business details, verification policies and legal statements must be reviewed and supplied by the website owner before launch.</p></div>}
